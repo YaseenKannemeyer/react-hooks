@@ -8,11 +8,12 @@ const Button = forwardRef((props, ref) => {
       setToggle(!toggle);
     },
   }));
+
   return (
-    <>
-      <button className="border-2 p-2 m-4">Button From Child</button>
+    <div className="flex flex-col items-center gap-2">
+      <button className="border px-4 py-2">Button From Child</button>
       {toggle && <span>Toggle</span>}
-    </>
+    </div>
   );
 });
 

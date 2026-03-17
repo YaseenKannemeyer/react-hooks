@@ -14,21 +14,32 @@ const StateTutorial = () => {
   };
 
   return (
-    <div className="flex flex-col m-10 align-center justify-center">
-      {counter}
-      <button onClick={increment} className="border-2 p-2 m-4">
-        Increment
-      </button>
+    <>
+      <h1 className="text-xl flex justify-center items-center mt-2">
+        StateTutorial
+      </h1>
+      <div className="flex justify-center items-center mb-10">
+        <div className="flex gap-12">
+          {/* Counter Section */}
+          <div className="flex flex-row items-center">
+            <p className="text-xl m-3">{counter}</p>
+            <button onClick={increment} className="border px-4 py-2">
+              Increment
+            </button>
+          </div>
 
-      <div>
-        <input
-          placeholder="enter something..."
-          onChange={onChange}
-          className="border-2 p-2 m-4"
-        />
-        {inputValue}
+          {/* Input Section */}
+          <div className="flex flex-row items-center">
+            <input
+              placeholder="enter something..."
+              onChange={onChange}
+              className="border px-4 py-2 m-3"
+            />
+            <p className="m-3">{inputValue}</p>
+          </div>
+        </div>
       </div>
-    </div>
+    </>
   );
 };
 

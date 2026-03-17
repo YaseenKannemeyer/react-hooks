@@ -15,20 +15,34 @@ const ReducerTutorial = () => {
   const [state, dispatch] = useReducer(reducer, { count: 0, showText: true });
 
   return (
-    <div className="flex flex-col m-10 align-center justify-center">
-      <h1>{state.count}</h1>
-      <button
-        onClick={() => {
-          dispatch({ type: "INCREMENT" });
-          dispatch({ type: "toggleShowText" });
-        }}
-        className="border-2 p-2 m-4"
-      >
-        Click here
-      </button>
+    <>
+      <h1 className="text-xl flex justify-center items-center">
+        ReducerTutorial
+      </h1>
+      <div className="flex justify-center items-center mb-10 ">
+        <div className="flex">
+          <div className="flex flex-col items-center gap-4">
+            <h1 className="text-2xl">{state.count}</h1>
 
-      {state.showText && <p>This is some text that can be toggled.</p>}
-    </div>
+            <button
+              onClick={() => {
+                dispatch({ type: "INCREMENT" });
+                dispatch({ type: "toggleShowText" });
+              }}
+              className="border px-4 py-2"
+            >
+              Click here
+            </button>
+
+            {state.showText && (
+              <p className="text-center max-w-xs">
+                This is some text that can be toggled.
+              </p>
+            )}
+          </div>
+        </div>
+      </div>
+    </>
   );
 };
 

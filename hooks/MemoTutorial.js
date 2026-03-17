@@ -32,18 +32,23 @@ export default function MemoTutorial() {
   const getLongestName = useMemo(() => findLongestName(data), [toggle]);
 
   return (
-    <div className="border-2 p-2 m-4">
-      <div> {getLongestName} </div>
+    <div className="flex justify-center items-center m-10">
+      <div className="flex">
+        <div className="flex flex-col items-center gap-4">
+          <h1 className="text-xl">MemoTutorial</h1>
 
-      <button
-        onClick={() => {
-          setToggle(!toggle);
-        }}
-      >
-        {" "}
-        Toggle
-      </button>
-      {toggle && <h1> toggle </h1>}
+          <div className="text-center max-w-xs break-all">{getLongestName}</div>
+
+          <button
+            onClick={() => setToggle(!toggle)}
+            className="border px-4 py-2"
+          >
+            Toggle
+          </button>
+
+          {toggle && <h1>toggle</h1>}
+        </div>
+      </div>
     </div>
   );
 }

@@ -12,8 +12,18 @@ function LayoutEffectTutorial() {
   }, []);
 
   return (
-    <div className="flex flex-col m-10 align-center justify-center">
-      <input ref={inputRef} className="border-2 p-2 m-4" />
+    <div className="flex justify-center items-center m-10">
+      <div className="flex">
+        <div className="flex flex-col items-center gap-4">
+          <h1 className="text-xl">LayoutEffectTutorial</h1>
+
+          <input
+            ref={inputRef}
+            placeholder="Type something..."
+            className="border px-4 py-2"
+          />
+        </div>
+      </div>
     </div>
   );
 }

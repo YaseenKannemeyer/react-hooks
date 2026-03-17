@@ -2,24 +2,37 @@ import React, { useRef } from "react";
 
 function RefTutorial() {
   const inputRef = useRef(null);
+  const headingRef = useRef(null);
 
   const onClick = () => {
-    inputRef.current.focus();
+    headingRef.current.innerText = inputRef.current.value;
     inputRef.current.value = "";
+    inputRef.current.focus();
   };
 
   return (
-    <div className="flex flex-col m-10 align-center justify-center">
-      <h1>Yaseen</h1>
-      <input
-        placeholder="enter name..."
-        className="border-2 p-2 m-4"
-        ref={inputRef}
-      />
-      <button onClick={onClick} className="border-2 p-1">
-        Change Name
-      </button>
-    </div>
+    <>
+      <h1 className="text-xl flex justify-center items-center">RefTutorial</h1>
+      <div className="flex justify-center items-center mb-10">
+        <div className="flex">
+          <div className="flex flex-col items-center gap-4">
+            <h1 ref={headingRef} className="text-xl">
+              Yaseen
+            </h1>
+
+            <input
+              placeholder="enter name..."
+              className="border px-4 py-2"
+              ref={inputRef}
+            />
+
+            <button onClick={onClick} className="border px-4 py-1">
+              Change Name
+            </button>
+          </div>
+        </div>
+      </div>
+    </>
   );
 }
 

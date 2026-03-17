@@ -5,8 +5,8 @@ function User() {
   const { username } = useContext(AppContext);
 
   return (
-    <div>
-      <h1>User: {username}</h1>
+    <div className="flex flex-col items-center">
+      <h1 className="text-lg">User: {username}</h1>
     </div>
   );
 }

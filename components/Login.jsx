@@ -5,12 +5,13 @@ function Login() {
   const { setUsername } = useContext(AppContext);
 
   return (
-    <div>
+    <div className="flex flex-col items-center">
       <input
         onChange={(event) => {
           setUsername(event.target.value);
         }}
-        className="border-2 p-2 m-4"
+        placeholder="Enter username..."
+        className="border px-4 py-2"
       />
     </div>
   );

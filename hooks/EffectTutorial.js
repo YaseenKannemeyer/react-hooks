@@ -15,13 +15,23 @@ function EffectTutorial() {
   }, []);
 
   return (
-    <div className="flex flex-col m-10 align-center justify-center">
-      EffectTutorial
-      <h1>{data}</h1>
-      <h1>{count}</h1>
-      <button onClick={() => setCount(count + 1)} className="border-2 p-2 m-4">
-        Click
-      </button>
+    <div className="flex justify-center items-center m-10">
+      <div className="flex">
+        <div className="flex flex-col items-center gap-4">
+          <h1 className="text-xl">EffectTutorial</h1>
+
+          <h1 className="text-center max-w-xs break-all">{data}</h1>
+
+          <h1 className="text-2xl">{count}</h1>
+
+          <button
+            onClick={() => setCount(count + 1)}
+            className="border px-4 py-2"
+          >
+            Click
+          </button>
+        </div>
+      </div>
     </div>
   );
 }
