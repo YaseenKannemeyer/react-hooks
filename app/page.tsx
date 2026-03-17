@@ -6,6 +6,7 @@ import EffectTutorial from "../hooks/EffectTutorial";
 import RefTutorial from "../hooks/RefTutorial";
 import LayoutEffectTutorial from "../hooks/LayoutEffectTutorial";
 import ImperativeTutorial from "../hooks/ImperativeHandle";
+import ContextTutorial from "../hooks/ContextTutorial";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <RefTutorial />
       <LayoutEffectTutorial />
       <ImperativeTutorial />
+      <ContextTutorial />
     </>
   );
 }
