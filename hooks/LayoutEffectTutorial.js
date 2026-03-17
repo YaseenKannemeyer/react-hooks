@@ -13,7 +13,7 @@ function LayoutEffectTutorial() {
 
   return (
     <div className="flex flex-col m-10 align-center justify-center">
-      <input ref={inputRef} value="Yaseen" className="border-2 p-2 m-4" />
+      <input ref={inputRef} className="border-2 p-2 m-4" />
     </div>
   );
 }
