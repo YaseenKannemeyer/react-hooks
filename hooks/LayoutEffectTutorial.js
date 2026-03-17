@@ -1,15 +1,21 @@
-import React, { useLayoutEffect, useEffect, use } from "react";
+import React, { useLayoutEffect, useEffect, useRef } from "react";
 
 function LayoutEffectTutorial() {
+  const inputRef = useRef(null);
+
   useLayoutEffect(() => {
-    // This will run after the DOM is updated and layout is calculated
+    console.log(inputRef.current.value);
   }, []);
 
   useEffect(() => {
-    // This will run after the component is rendered and painted on the screen
+    inputRef.current.value = "HELLO";
   }, []);
 
-  return <div>LayoutEffectTutorial</div>;
+  return (
+    <div className="flex flex-col m-10 align-center justify-center">
+      <input ref={inputRef} value="Yaseen" className="border-2 p-2 m-4" />
+    </div>
+  );
 }
 
 export default LayoutEffectTutorial;
