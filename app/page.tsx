@@ -3,6 +3,7 @@
 import StateTutorial from "../hooks/StateTutorial";
 import ReducerTutorial from "../hooks/ReducerTutorial";
 import EffectTutorial from "../hooks/EffectTutorial";
+import RefTutorial from "../hooks/RefTutorial";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <StateTutorial />
       <ReducerTutorial />
       <EffectTutorial />
+      <RefTutorial />
     </>
   );
 }
